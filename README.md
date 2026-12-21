@@ -1,6 +1,6 @@
 # Lifelong Learning for Autonomous Driving
 
-This is the official repository of paper _''A Survey on Lifelong Learning for Autonomous Driving: Methods, Benchmarks, Challenges and Future Directions'', Yunlong Lin, Sizhe Fan, Tongshuai Wu, Zirui Li, Chao Lu, Jianwei Gong, and Matthias Althoff_.
+This is the official repository of paper _''A Survey on Lifelong Learning for Autonomous Driving: Methods, Benchmarks, Challenges and Future Directions''.
 
 
 
