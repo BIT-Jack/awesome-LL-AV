@@ -1,6 +1,6 @@
 # Lifelong Learning for Autonomous Driving
 
-This is the official repository of paper _''A Survey on Lifelong Learning for Autonomous Driving: Methods, Benchmarks, Challenges and Future Directions''.
+This is the official repository of paper _''A Survey on Lifelong Learning for Autonomous Driving: Methods, Benchmarks, Challenges and Future Directions''_.
 
 
 
